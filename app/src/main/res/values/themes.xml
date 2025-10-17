@@ -14,4 +14,10 @@
     </style>
 
     <style name="Theme.MyProj3k" parent="Base.Theme.MyProj3k" />
+
+    <style name="RoundedImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item> <!-- ปรับค่า dp ตรงนี้เพื่อเปลี่ยนความโค้ง -->
+    </style>
+
 </resources>

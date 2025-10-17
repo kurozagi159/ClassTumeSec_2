@@ -1,6 +1,5 @@
 package com.example.myproj3k;
 
-// Import ที่จำเป็นทั้งหมด
 import android.app.AlarmManager;
 import android.app.PendingIntent;
 import android.content.Context;
@@ -50,7 +49,6 @@ public class MainActivity1 extends AppCompatActivity {
     // ตัวแปรสำหรับเก็บเวลาเป้าหมาย
     private Calendar targetCalendarMorning;
     private Calendar targetCalendarAfternoon;
-
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
