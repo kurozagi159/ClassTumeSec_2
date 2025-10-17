@@ -1,0 +1,4 @@
+<resources>
+    <style name="Base.Theme.MyProj3k" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+</resources>
